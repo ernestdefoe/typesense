@@ -24,12 +24,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Typesense\\": "src/"
-        }
+            "ErnestDefoe\\Typesense\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Typesense\\Tests\\": "tests/"
+            "ErnestDefoe\\Typesense\\Tests\\": "tests/"
         }
     },
     "extra": {

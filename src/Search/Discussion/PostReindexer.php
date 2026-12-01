@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Search\Discussion;
+namespace ErnestDefoe\Typesense\Search\Discussion;
 
-use Ernestdefoe\Typesense\TypesenseConnection;
+use ErnestDefoe\Typesense\TypesenseConnection;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Search\IndexerInterface;

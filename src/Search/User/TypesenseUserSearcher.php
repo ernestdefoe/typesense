@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Search\User;
+namespace ErnestDefoe\Typesense\Search\User;
 
 use Flarum\User\Search\UserSearcher;
 

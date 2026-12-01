@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Tests\integration\api;
+namespace ErnestDefoe\Typesense\Tests\integration\api;
 
-use Ernestdefoe\Typesense\Tests\integration\TypesenseTestCase;
+use ErnestDefoe\Typesense\Tests\integration\TypesenseTestCase;
 use PHPUnit\Framework\Attributes\Test;
 
 /** Writes reach the index, and never fail because of it. */

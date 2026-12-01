@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Search\User;
+namespace ErnestDefoe\Typesense\Search\User;
 
-use Ernestdefoe\Typesense\Search\AbstractTypesenseFulltextFilter;
+use ErnestDefoe\Typesense\Search\AbstractTypesenseFulltextFilter;
 
 class FulltextFilter extends AbstractTypesenseFulltextFilter
 {

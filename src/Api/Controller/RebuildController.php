@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Api\Controller;
+namespace ErnestDefoe\Typesense\Api\Controller;
 
-use Ernestdefoe\Typesense\Job\RebuildJob;
-use Ernestdefoe\Typesense\TypesenseConnection;
+use ErnestDefoe\Typesense\Job\RebuildJob;
+use ErnestDefoe\Typesense\TypesenseConnection;
 use Flarum\Http\RequestUtil;
 use Illuminate\Contracts\Queue\Queue;
 use Laminas\Diactoros\Response\JsonResponse;

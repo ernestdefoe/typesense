@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Search;
+namespace ErnestDefoe\Typesense\Search;
 
-use Ernestdefoe\Typesense\TypesenseConnection;
+use ErnestDefoe\Typesense\TypesenseConnection;
 use Flarum\Search\IndexerInterface;
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Illuminate\Database\Eloquent\Builder;

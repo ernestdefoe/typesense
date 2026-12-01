@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Search;
+namespace ErnestDefoe\Typesense\Search;
 
 use Flarum\Search\AbstractDriver;
 

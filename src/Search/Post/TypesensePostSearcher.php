@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Search\Post;
+namespace ErnestDefoe\Typesense\Search\Post;
 
 use Flarum\Post\Filter\PostSearcher;
 

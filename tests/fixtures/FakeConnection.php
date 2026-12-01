@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Tests\fixtures;
+namespace ErnestDefoe\Typesense\Tests\fixtures;
 
-use Ernestdefoe\Typesense\TypesenseConnection;
+use ErnestDefoe\Typesense\TypesenseConnection;
 use Flarum\Foundation\Config;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Illuminate\Contracts\Cache\Repository as Cache;

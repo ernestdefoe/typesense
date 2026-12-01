@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Search;
+namespace ErnestDefoe\Typesense\Search;
 
-use Ernestdefoe\Typesense\TypesenseConnection;
+use ErnestDefoe\Typesense\TypesenseConnection;
 use Flarum\Search\AbstractFulltextFilter;
 use Flarum\Search\Database\DatabaseSearchState;
 use Flarum\Search\SearchState;

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Tests\integration\api;
+namespace ErnestDefoe\Typesense\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Typesense\Tests\integration\TypesenseTestCase;
+use ErnestDefoe\Typesense\Tests\integration\TypesenseTestCase;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use PHPUnit\Framework\Attributes\Test;

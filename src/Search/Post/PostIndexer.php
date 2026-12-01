@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Search\Post;
+namespace ErnestDefoe\Typesense\Search\Post;
 
-use Ernestdefoe\Typesense\Search\AbstractIndexer;
+use ErnestDefoe\Typesense\Search\AbstractIndexer;
 use Flarum\Post\Post;
 use Illuminate\Database\Eloquent\Builder;
 

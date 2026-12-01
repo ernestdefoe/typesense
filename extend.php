@@ -1,20 +1,20 @@
 <?php
 
-use Ernestdefoe\Typesense\Api\Controller\RebuildController;
-use Ernestdefoe\Typesense\Api\Controller\TestConnectionController;
-use Ernestdefoe\Typesense\Console\IndexCommand;
-use Ernestdefoe\Typesense\Provider\SearchProvider;
-use Ernestdefoe\Typesense\Search\Discussion\DiscussionIndexer;
-use Ernestdefoe\Typesense\Search\Discussion\FulltextFilter as DiscussionFulltextFilter;
-use Ernestdefoe\Typesense\Search\Discussion\PostReindexer;
-use Ernestdefoe\Typesense\Search\Discussion\TypesenseDiscussionSearcher;
-use Ernestdefoe\Typesense\Search\Post\FulltextFilter as PostFulltextFilter;
-use Ernestdefoe\Typesense\Search\Post\PostIndexer;
-use Ernestdefoe\Typesense\Search\Post\TypesensePostSearcher;
-use Ernestdefoe\Typesense\Search\TypesenseSearchDriver;
-use Ernestdefoe\Typesense\Search\User\FulltextFilter as UserFulltextFilter;
-use Ernestdefoe\Typesense\Search\User\TypesenseUserSearcher;
-use Ernestdefoe\Typesense\Search\User\UserIndexer;
+use ErnestDefoe\Typesense\Api\Controller\RebuildController;
+use ErnestDefoe\Typesense\Api\Controller\TestConnectionController;
+use ErnestDefoe\Typesense\Console\IndexCommand;
+use ErnestDefoe\Typesense\Provider\SearchProvider;
+use ErnestDefoe\Typesense\Search\Discussion\DiscussionIndexer;
+use ErnestDefoe\Typesense\Search\Discussion\FulltextFilter as DiscussionFulltextFilter;
+use ErnestDefoe\Typesense\Search\Discussion\PostReindexer;
+use ErnestDefoe\Typesense\Search\Discussion\TypesenseDiscussionSearcher;
+use ErnestDefoe\Typesense\Search\Post\FulltextFilter as PostFulltextFilter;
+use ErnestDefoe\Typesense\Search\Post\PostIndexer;
+use ErnestDefoe\Typesense\Search\Post\TypesensePostSearcher;
+use ErnestDefoe\Typesense\Search\TypesenseSearchDriver;
+use ErnestDefoe\Typesense\Search\User\FulltextFilter as UserFulltextFilter;
+use ErnestDefoe\Typesense\Search\User\TypesenseUserSearcher;
+use ErnestDefoe\Typesense\Search\User\UserIndexer;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Api\Schema\Attribute;
 use Flarum\Discussion\Discussion;

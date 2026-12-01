@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Typesense;
+namespace ErnestDefoe\Typesense;
 
 use Flarum\Foundation\Config;
 use Flarum\Settings\SettingsRepositoryInterface;

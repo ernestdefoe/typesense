@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Tests\integration;
+namespace ErnestDefoe\Typesense\Tests\integration;
 
-use Ernestdefoe\Typesense\Tests\fixtures\FakeConnection;
-use Ernestdefoe\Typesense\Tests\fixtures\FakeTypesense;
-use Ernestdefoe\Typesense\TypesenseConnection;
+use ErnestDefoe\Typesense\Tests\fixtures\FakeConnection;
+use ErnestDefoe\Typesense\Tests\fixtures\FakeTypesense;
+use ErnestDefoe\Typesense\TypesenseConnection;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;
 use Flarum\User\User;

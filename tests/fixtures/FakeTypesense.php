@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Tests\fixtures;
+namespace ErnestDefoe\Typesense\Tests\fixtures;
 
 use Nyholm\Psr7\Response;
 use Psr\Http\Client\ClientInterface;

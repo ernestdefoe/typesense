@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Provider;
+namespace ErnestDefoe\Typesense\Provider;
 
-use Ernestdefoe\Typesense\Search\Discussion\TypesenseDiscussionSearcher;
-use Ernestdefoe\Typesense\Search\Post\TypesensePostSearcher;
-use Ernestdefoe\Typesense\Search\User\TypesenseUserSearcher;
-use Ernestdefoe\Typesense\TypesenseConnection;
+use ErnestDefoe\Typesense\Search\Discussion\TypesenseDiscussionSearcher;
+use ErnestDefoe\Typesense\Search\Post\TypesensePostSearcher;
+use ErnestDefoe\Typesense\Search\User\TypesenseUserSearcher;
+use ErnestDefoe\Typesense\TypesenseConnection;
 use Flarum\Discussion\Search\DiscussionSearcher;
 use Flarum\Foundation\AbstractServiceProvider;
 use Flarum\Post\Filter\PostSearcher;

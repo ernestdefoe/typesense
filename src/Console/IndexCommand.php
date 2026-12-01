@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Console;
+namespace ErnestDefoe\Typesense\Console;
 
-use Ernestdefoe\Typesense\Search\Discussion\DiscussionIndexer;
-use Ernestdefoe\Typesense\Search\Post\PostIndexer;
-use Ernestdefoe\Typesense\Search\User\UserIndexer;
-use Ernestdefoe\Typesense\TypesenseConnection;
+use ErnestDefoe\Typesense\Search\Discussion\DiscussionIndexer;
+use ErnestDefoe\Typesense\Search\Post\PostIndexer;
+use ErnestDefoe\Typesense\Search\User\UserIndexer;
+use ErnestDefoe\Typesense\TypesenseConnection;
 use Flarum\Console\AbstractCommand;
 use Flarum\Search\IndexerInterface;
 use Symfony\Component\Console\Input\InputOption;

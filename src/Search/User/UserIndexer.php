@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Search\User;
+namespace ErnestDefoe\Typesense\Search\User;
 
-use Ernestdefoe\Typesense\Search\AbstractIndexer;
+use ErnestDefoe\Typesense\Search\AbstractIndexer;
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;
 

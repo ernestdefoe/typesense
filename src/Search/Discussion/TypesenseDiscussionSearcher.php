@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Search\Discussion;
+namespace ErnestDefoe\Typesense\Search\Discussion;
 
 use Flarum\Discussion\Search\DiscussionSearcher;
 

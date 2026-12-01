@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Typesense\Api\Controller;
+namespace ErnestDefoe\Typesense\Api\Controller;
 
-use Ernestdefoe\Typesense\TypesenseConnection;
+use ErnestDefoe\Typesense\TypesenseConnection;
 use Flarum\Http\RequestUtil;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;
